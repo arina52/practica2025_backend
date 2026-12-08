@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Uploaded documents
+uploads/
+
+# Generated certificates and CRLs
+chain_ca/
+crls/
+
+# Generated signature files
+*.pdf
+*.p7s
+*.tst
+pkcs7_structure.txt
+tsa.cer
+tsa_root.pem
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
